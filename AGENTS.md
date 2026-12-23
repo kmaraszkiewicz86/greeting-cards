@@ -4,7 +4,8 @@
 
 - This project serves interactive greeting cards using Vite, TypeScript, HTML, and CSS without a frontend framework.
 - `src/main.ts` loads pages registered in `src/app/pages.ts`. `src/styles.css` contains shared styles.
-- Keep each card in `src/app/pages/<occasion>/` with separate HTML, CSS, and TypeScript files. Store card-specific assets with the page.
+- Keep each card in `src/app/pages/<occasion>/` with separate HTML, CSS, and TypeScript files.
+- Store images and attachments in `src/assets/`. Use `src/assets/<occasion>/` for card-specific files.
 - To add a card, export `mount(container: HTMLElement)` from its TypeScript entry and register its URL and lazy import in `src/app/pages.ts`.
 
 ## Code and documentation

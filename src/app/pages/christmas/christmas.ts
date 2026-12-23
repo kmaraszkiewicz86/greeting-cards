@@ -1,6 +1,6 @@
 import template from './christmas.html?raw';
-import sceneUrl from './christmas-scene.jpg';
-import photoUrl from './greeting-photo.png';
+import sceneUrl from '../../../assets/christmas/christmas-scene.jpg';
+import photoUrl from '../../../assets/christmas/greeting-photo-makeup.png';
 import { openGift } from './gift';
 import './christmas.css';
 
