@@ -1,0 +1,64 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #242d26;
+  background: #f6efe2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(ellipse at 50% 24%, #fffaf0, #f6efe2 65%);
+}
+
+:focus-visible {
+  outline: 3px solid #8e2828;
+  outline-offset: 4px;
+}
+
+.site-header {
+  display: flex;
+  width: min(1120px, calc(100% - 48px));
+  min-height: 72px;
+  align-items: center;
+  margin-inline: auto;
+  border-bottom: 1px solid #ded0b8;
+}
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: inherit;
+  font: 600 1.06rem Georgia, serif;
+}
+
+.brand-mark {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid #d5b999;
+  border-radius: 50%;
+  color: #8e2828;
+  font: 1.2rem/1 system-ui, sans-serif;
+}
+
+.missing-page {
+  padding: 48px 24px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    width: calc(100% - 32px);
+    min-height: 60px;
+  }
+}

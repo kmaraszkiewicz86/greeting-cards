@@ -1,0 +1,40 @@
+<article class="christmas-card" aria-labelledby="christmas-title">
+  <header class="card-heading">
+    <p class="card-occasion">Boże Narodzenie</p>
+    <h1 id="christmas-title">Świąteczna <em>niespodzianka</em></h1>
+  </header>
+
+  <div class="scene">
+    <img
+      class="scene-image"
+      width="1536"
+      height="1024"
+      fetchpriority="high"
+      alt="Rozświetlona choinka i Święty Mikołaj przy saniach z reniferami w zaśnieżonym lesie"
+    />
+    <div class="scene-snow" aria-hidden="true"></div>
+
+    <button class="gift" type="button" aria-haspopup="dialog" aria-controls="christmas-greeting">
+      <span class="gift-glow" aria-hidden="true"></span>
+      <span class="gift-lid" aria-hidden="true"><span class="gift-bow"></span></span>
+      <span class="gift-box"><span class="gift-label">Kliknij mnie</span></span>
+    </button>
+  </div>
+
+  <div class="card-ornament" aria-hidden="true">✦</div>
+
+  <dialog class="greeting" id="christmas-greeting" aria-labelledby="greeting-title">
+    <form method="dialog" class="greeting-close-form">
+      <button class="greeting-close" type="submit" aria-label="Zamknij kartkę" autofocus>×</button>
+    </form>
+    <h2 id="greeting-title">Wesołych Świąt!</h2>
+    <img
+      class="greeting-photo"
+      width="1536"
+      height="1024"
+      decoding="async"
+      fetchpriority="low"
+      alt="Świąteczny kolaż ze zdjęciami psa w stroju Mikołaja i pary w swetrach świątecznych"
+    />
+  </dialog>
+</article>
